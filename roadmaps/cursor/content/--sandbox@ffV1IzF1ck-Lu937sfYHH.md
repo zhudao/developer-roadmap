@@ -1,8 +1,8 @@
 # --sandbox
 
-`--sandbox` sets the sandbox mode to `enabled` or `disabled`. When enabled, commands run with limited file and network access. The setting persists, and `/sandbox` changes it inside a session.
+`--sandbox <profile>` limits what the agent and its commands can read, write and reach on the network. The built-in profiles are `off` (the default), `workspace`, `devbox`, `read-only` and `strict`, and `grok --sandbox enabled` starts the workspace sandbox. You can define your own profiles in `sandbox.toml`, or set `[sandbox] profile` in `~/.grok/config.toml` or `GROK_SANDBOX`. Permissions decide whether a tool call runs, and the sandbox limits what an approved call can do.
 
 Visit the following resources to learn more:
 
-- [@official@Run modes](https://cursor.com/docs/agent/security/run-modes)
-- [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)
+- [@official@Sandbox](https://docs.grok.com/build/features/sandbox)
+- [@official@Permissions](https://docs.grok.com/build/features/permissions)

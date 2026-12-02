@@ -4,6 +4,5 @@ The terminal sandbox runs agent shell commands with read and write access inside
 
 Visit the following resources to learn more:
 
-- [@official@Run modes](https://cursor.com/docs/agent/security/run-modes)
-- [@official@Terminal tool](https://cursor.com/docs/agent/tools/terminal)
-- [@article@Cursor Agent: The Terminal Tool](https://www.learncursor.dev/learn/cursor-agents/agent-terminal-tool)
+- [@official@Run modes](https://docs.grok.com/build/agents-window/agent/security/run-modes)
+- [@official@Terminal](https://docs.grok.com/build/agents-window/agent/tools/terminal)
